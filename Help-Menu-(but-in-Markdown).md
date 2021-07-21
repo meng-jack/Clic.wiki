@@ -1,6 +1,6 @@
 # How to use (or play) | Help Menu
 
-**Up to date with version:** 1.0z
+**Up to date with version:** 1.0z | Remake
 
 This page will mainly teach you how to use this program without having to use the program directly.
 

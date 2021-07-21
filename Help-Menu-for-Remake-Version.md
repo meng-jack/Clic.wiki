@@ -14,6 +14,8 @@ Discord Server | [Click here](https://discord.gg/PbJQRT9zQ8)
 
 My Email | [Click Here](https://raw.githubusercontent.com/exoad/exoad/extra/ex.txt)
 
+Download this version | [Click Here](https://github.com/exoad/ClickGame/releases/download/1.0z/build.jar)
+
 [ . . . ]
 ___
 

@@ -1,4 +1,4 @@
-# Welcome to the ClickGame wiki!
+# Welcome to the Clic wiki!
 
 Here you can find things related to the program.
 ___

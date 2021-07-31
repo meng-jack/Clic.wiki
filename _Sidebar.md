@@ -1,8 +1,15 @@
-# Version Help Menu Listings
+# Clic - Program
 
-This is the place to find specific Help Menus dedicated to separate versions.
+Clic is a simple program that I made for fun, and I like to keep it updated with simple features.
 
-**Why separate help menus and not just update a single one?**
+___
+In this Wiki of this repo, you will most likely find "help menus" for individual versions. You might ask, "Why not just overwrite the Help Menus with the most current version's help menu?" Well, it's because I want to preserve each individual version's features and for you to see the development :).
 
-This is because although, I could overwrite the older ones, I feel like it is better to preserve different versions of the program and their own features and mechanics.
+___
+
+**Current Available Versions with Help Menus:**
+`1.1z`
+`1.1.1F`
+
+
 

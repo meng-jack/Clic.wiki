@@ -1,9 +1,10 @@
 # Welcome to the Clic wiki!
 
 Here you can find things related to the program.
+
 ___
 
-**Current Avaliable Pages**
+This is Wiki is mainly for the avaliability of the Help Menus for separate versions.
 
-1. [ [ Help Wiki ] ](https://github.com/exoad/ClickGame/wiki/Help-Menu-(but-in-Markdown))
+Check the sidebar!
 
